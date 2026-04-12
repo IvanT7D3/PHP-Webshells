@@ -2,7 +2,7 @@
 
 Different webshells I downloaded from other Github repositories, to understand more about PHP webshells.
 
-This repository contains some well known PHP webshells and other similar files, along with some basic examples, in case anybody is interested in trying to understand how webshells are created.
+This repository contains some well known PHP webshells and other similar files, along with some basic examples, in case anybody is interested in learning how webshells are created.
 
 # ! Warning !
 
