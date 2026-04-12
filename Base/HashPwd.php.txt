@@ -1,0 +1,3 @@
+<?php
+	echo password_hash("admin", PASSWORD_BCRYPT); //You can use this to generate a new password hash for the login page of BasicWebshell.php
+?>

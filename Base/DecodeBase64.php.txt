@@ -1,0 +1,7 @@
+<?php
+	$encoded = ""; //In case you want to decode the BasicWebshell.php after you encoded it
+	$decoded = base64_decode($encoded);
+	echo "<pre>";
+	echo htmlspecialchars($decoded);
+	echo "</pre>";
+?>

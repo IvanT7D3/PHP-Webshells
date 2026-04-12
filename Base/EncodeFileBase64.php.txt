@@ -1,0 +1,4 @@
+<?php
+	$code = file_get_contents('BasicWebshell.php'); //Write the name of a file that you want to encode using base64
+	echo base64_encode($code);
+?>

